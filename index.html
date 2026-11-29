@@ -1161,8 +1161,8 @@ function updCamera(dt,auto){ const p=G.player, c=G.cam; const aspect=VIEW.w/VIEW
  if(aspect>=1&&!$('#touch').classList.contains('hidden')) minX-=halfW*.36; // sideways on a phone: leave room so the start is not under the left buttons
  c.x=maxX>minX?clamp(c.x,minX,maxX):(AR?(AR[0]+AR[1]+1)/2:G.W/2); if(aspect<1) c.y=Math.max(c.y,2.5); else { c.y=Math.max(c.y,G.theme.camMinY); if(G.H) c.y=Math.min(c.y,G.H-halfH+1); } // upright: always follow the player
  G.shake=Math.max(0,G.shake-dt); const sh=G.shake*G.shake*3, sx=(Math.random()-.5)*sh, sy=(Math.random()-.5)*sh;
- // upright: keep the player's feet just above the middle of the screen, clear of the buttons below
- const lift=aspect<1?.04*halfH-1.9:0; if(G.under) G.under.visible=aspect<1;
+ // upright: the player's feet sit two thirds down, so the earth takes the bottom third (under the buttons)
+ const lift=aspect<1?halfH/3-1.9:0; if(G.under) G.under.visible=aspect<1;
  camera.position.set(c.x+sx,c.y+3.6+lift+sy,dist); camera.lookAt(c.x+sx*.5,c.y+.4+lift,0); placeBackdrop(dist,c.y+3.6+lift,c.y+.4+lift,c.x);
  sun.position.set(c.x-12,c.y+30,22); sun.target.position.set(c.x,c.y,0); }
 

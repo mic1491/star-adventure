@@ -105,21 +105,21 @@ canvas{display:block}
 #msg .msgText{font-size:20px;font-weight:700;margin:20px 0 0}
 #pops{position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}
 .pop{position:absolute;left:0;top:0;font-weight:900;font-size:20px;text-shadow:0 2px 0 #000,0 0 6px #000;white-space:nowrap}
-#touch{--u:min(1px,calc(100vh/390));--sb:env(safe-area-inset-bottom,0px);position:fixed;left:0;right:0;bottom:0;height:calc(242*var(--u) + var(--sb));z-index:6;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#touch{--u:min(1px,calc(100vh/390));--sb:env(safe-area-inset-bottom,0px);position:fixed;left:0;right:0;bottom:0;height:calc(262*var(--u) + var(--sb));z-index:6;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 #touch .tb{position:absolute;box-sizing:border-box;margin-bottom:var(--sb);display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(14,10,40,.34);border:3px solid rgba(255,255,255,.6);color:#fff;font-weight:900;font-size:calc(28*var(--u));text-shadow:0 2px 0 #000;pointer-events:none}
 #touch .tb.on,#touch .pad span.on{background:rgba(255,214,70,.6)}#touch .tb.off{display:none}
-#tbPad{left:calc(10*var(--u) + env(safe-area-inset-left,0px));bottom:calc(90*var(--u));width:calc(172*var(--u));height:calc(96*var(--u));border-radius:999px!important;overflow:hidden}
+#tbPad{left:calc(8*var(--u) + env(safe-area-inset-left,0px));bottom:calc(66*var(--u));width:calc(160*var(--u));height:calc(92*var(--u));border-radius:999px!important;overflow:hidden}
 #tbPad span{flex:1;height:100%;display:flex;align-items:center;justify-content:center;font-size:calc(36*var(--u))}#tbPad span+span{border-left:2px solid rgba(255,255,255,.35)}
-#tbDown{left:calc(63*var(--u) + env(safe-area-inset-left,0px));bottom:calc(14*var(--u));width:calc(66*var(--u));height:calc(66*var(--u))}
+#tbDown{left:calc(60*var(--u) + env(safe-area-inset-left,0px));bottom:calc(5*var(--u));width:calc(56*var(--u));height:calc(56*var(--u))}
 #tbJump,#tbDash,#tbSkill,#tbFire{margin-right:env(safe-area-inset-right,0px);flex-direction:column;line-height:1.05}
-#tbJump{right:calc(12*var(--u));bottom:calc(38*var(--u));width:calc(106*var(--u));height:calc(106*var(--u));font-size:calc(38*var(--u))!important;background:rgba(40,150,90,.5)!important}
-#tbDash{right:calc(128*var(--u));bottom:calc(12*var(--u));width:calc(76*var(--u));height:calc(76*var(--u))}
-#tbSkill{right:calc(30*var(--u));bottom:calc(156*var(--u));width:calc(78*var(--u));height:calc(78*var(--u));background:rgba(190,120,20,.5)!important}
+#tbJump{right:calc(8*var(--u));bottom:calc(60*var(--u));width:calc(104*var(--u));height:calc(104*var(--u));font-size:calc(38*var(--u))!important;background:rgba(40,150,90,.5)!important}
+#tbDash{right:calc(124*var(--u));bottom:calc(72*var(--u));width:calc(80*var(--u));height:calc(80*var(--u))}
+#tbSkill{right:calc(22*var(--u));bottom:calc(176*var(--u));width:calc(76*var(--u));height:calc(76*var(--u));background:rgba(190,120,20,.5)!important}
 #tbSkill::after{content:'技能';font-size:calc(12*var(--u))}
-#tbFire{right:calc(124*var(--u));bottom:calc(110*var(--u));width:calc(66*var(--u));height:calc(66*var(--u));font-size:calc(22*var(--u))!important}
+#tbFire{right:calc(132*var(--u));bottom:calc(168*var(--u));width:calc(64*var(--u));height:calc(64*var(--u));font-size:calc(22*var(--u))!important}
 #tbJump.on,#tbSkill.on{background:rgba(255,214,70,.75)!important}
 /* held upright: the picture fills the whole screen and the buttons float over the bottom of it */
-@media (orientation:portrait){#touch{--u:min(1px,calc(100vw/390));height:calc(250*var(--u) + var(--sb));background:linear-gradient(transparent,rgba(12,8,36,.22))}
+@media (orientation:portrait){#touch{--u:min(1px,calc(100vw/390));height:calc(262*var(--u) + var(--sb));background:linear-gradient(transparent,rgba(12,8,36,.22))}
  #touch .tb{background:rgba(14,10,40,.34);border-color:rgba(255,255,255,.75);box-shadow:0 3px 10px rgba(0,0,0,.35)}}
 body.touch .keys,body.touch .mapHint{display:none}body.touch #mute{top:calc(6px + env(safe-area-inset-top,0px));bottom:auto;right:8px;width:34px;height:34px;font-size:17px}
 body.touch #hud:not(.hidden)~#mute{top:calc(66px + env(safe-area-inset-top,0px))}
